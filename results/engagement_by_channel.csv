@@ -1,0 +1,6 @@
+channel,accounts,avg_interactions_per_account,avg_interactions_per_subscription,error_rate_pct
+organic,114,520.2,50.69,5.66
+ads,98,506.1,49.6,5.7
+partner,89,495.1,49.74,5.59
+other,103,491.1,49.26,5.64
+event,96,489.3,51.22,5.55

@@ -1,0 +1,6 @@
+channel,accounts,pct_accounts_with_churn_event,top_churn_reason,tickets,avg_resolution_hours,avg_satisfaction,escalation_rate_pct
+ads,98,60.2,features,419,35.3,3.9,3.8
+event,96,70.8,support,376,34.7,3.97,5.1
+other,103,70.9,features,432,35.1,3.96,5.3
+organic,114,74.6,support,438,36.9,3.99,4.6
+partner,89,75.3,unknown,335,37.5,4.11,5.1

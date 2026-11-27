@@ -1,0 +1,18 @@
+check_name,result
+row count: accounts,500
+row count: subscriptions,5000
+row count: feature_usage,25000
+row count: churn_events,600
+row count: support_tickets,2000
+rows lost in load (all tables),0
+feature_usage: usage_ids reused by >1 event,21
+feature_usage: exact duplicate rows,0
+orphans: subscriptions without account,0
+orphans: usage without subscription,0
+orphans: churn events without account,0
+orphans: tickets without account,0
+empty strings left in date/score fields,0
+subscriptions ending before they start,0
+ARR not equal to MRR x 12,0
+subscriptions still active (end_date NULL),4514
+tickets without a satisfaction score,825
